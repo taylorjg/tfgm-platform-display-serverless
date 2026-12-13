@@ -17,7 +17,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/aws-lambda": "^8",
-    "@types/node": "^24.19.4",
+    "@types/node": "^24.19.5",
     "@vitest/eslint-plugin": "^1.6.28",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.2.0",
